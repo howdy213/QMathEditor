@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="images/arrows.bmp">assets/images/arrows.bmp</file>
+        <file alias="images/brace.bmp">assets/images/brace.bmp</file>
+        <file alias="images/braces.bmp">assets/images/braces.bmp</file>
+        <file alias="images/derivative.bmp">assets/images/derivative.bmp</file>
+        <file alias="images/dotsymb.bmp">assets/images/dotsymb.bmp</file>
+        <file alias="images/frs.bmp">assets/images/frs.bmp</file>
+        <file alias="images/function.bmp">assets/images/function.bmp</file>
+        <file alias="images/integral.bmp">assets/images/integral.bmp</file>
+        <file alias="images/Integrals.bmp">assets/images/Integrals.bmp</file>
+        <file alias="images/lower_greek.bmp">assets/images/lower_greek.bmp</file>
+        <file alias="images/matrix.bmp">assets/images/matrix.bmp</file>
+        <file alias="images/moresymb.bmp">assets/images/moresymb.bmp</file>
+        <file alias="images/Operator.bmp">assets/images/Operator.bmp</file>
+        <file alias="images/prod.bmp">assets/images/prod.bmp</file>
+        <file alias="images/specialc.bmp">assets/images/specialc.bmp</file>
+        <file alias="images/sum.bmp">assets/images/sum.bmp</file>
+        <file alias="images/upper_greek.bmp">assets/images/upper_greek.bmp</file>
+        <file alias="images/vector.bmp">assets/images/vector.bmp</file>
+        <file alias="images/logo.bmp">assets/logo.bmp</file>
+        <file alias="images/QMathEditor.ico">assets/QMathEditor.ico</file>
+        <file alias="fonts/lmath1.TTF">assets/lmath1.TTF</file>
+        <file alias="Entity.txt">assets/Entity.txt</file>
+    </qresource>
+</RCC>
